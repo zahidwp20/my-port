@@ -202,7 +202,7 @@
 
     $(document).ready(function () {
         new Typed("#typewriter", {
-          strings: ["Front End Developer", "WordPress Developer"], // Texts to type
+          strings: ["WordPress Developer", "Shopify Developer"], // Texts to type
           typeSpeed: 100, 
           backSpeed: 50,  
           backDelay: 1000, 
